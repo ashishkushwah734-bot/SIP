@@ -1,0 +1,16 @@
+.venv
+.venv/
+venv
+venv/
+data
+data/
+__pycache__
+__pycache__/
+.pytest_cache
+.pytest_cache/
+.git
+.git/
+*.log
+.env
+Untitled4.ipynb
+SIP_Project_Overview.pdf

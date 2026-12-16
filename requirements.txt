@@ -1,0 +1,32 @@
+# Core Scientific & Geospatial Stack
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.13.0
+pyarrow>=16.0.0,<21.0.0
+geopandas>=1.0.0
+pyproj>=3.7.0,<3.8.0
+shapely>=2.0.0
+libpysal>=4.12.0
+esda>=2.6.0
+networkx>=3.3
+
+# ML, Calibration, Conformal Uncertainty & Explainability
+scikit-learn>=1.6.1,<1.7.0
+xgboost>=2.1.0
+mapie>=1.0.0
+shap>=0.46.0
+joblib>=1.4.0
+
+# Reporting, Visualization & Web Serving
+fpdf2>=2.8.0
+matplotlib>=3.9.0
+plotly>=5.24.0
+streamlit>=1.39.0
+fastapi>=0.115.0
+uvicorn>=0.32.0
+pydantic>=2.9.0
+requests>=2.32.0
+httpx>=0.27.0
+
+# Testing
+pytest>=8.3.0

@@ -1,0 +1,159 @@
+{
+  "primary_model": {
+    "Model": "Hurdle XGBoost (Isotonic Calibrated)",
+    "PR-AUC": 0.33574041042582736,
+    "AUROC": 0.9392831607371352,
+    "Precision@15": 0.13589743589743591,
+    "Brier": 0.004414057106925728
+  },
+  "walk_forward_benchmark": [
+    {
+      "Model": "52-Wk Hist Mean",
+      "PR-AUC": 0.3576800638997367,
+      "AUROC": 0.916629115537771,
+      "Precision@15": 0.1391025641025641,
+      "Brier": 0.004368307744083807
+    },
+    {
+      "Model": "XGBoost (Temporal + Spatial)",
+      "PR-AUC": 0.33884429506908437,
+      "AUROC": 0.9601839764613571,
+      "Precision@15": 0.1371794871794872,
+      "Brier": 0.051337851108123896
+    },
+    {
+      "Model": "Hurdle XGBoost (Isotonic Calibrated)",
+      "PR-AUC": 0.33574041042582736,
+      "AUROC": 0.9392831607371352,
+      "Precision@15": 0.13589743589743591,
+      "Brier": 0.004414057106925728
+    },
+    {
+      "Model": "Logistic Regression",
+      "PR-AUC": 0.3314857286639873,
+      "AUROC": 0.957898906080985,
+      "Precision@15": 0.13846153846153847,
+      "Brier": 0.004190060735861397
+    },
+    {
+      "Model": "XGBoost (Temporal Only)",
+      "PR-AUC": 0.3124354336202557,
+      "AUROC": 0.9479876978447747,
+      "Precision@15": 0.13782051282051283,
+      "Brier": 0.05792588306322682
+    },
+    {
+      "Model": "Persistence",
+      "PR-AUC": 0.223168747093501,
+      "AUROC": 0.619890581181046,
+      "Precision@15": 0.05448717948717949,
+      "Brier": 0.004894959479415629
+    }
+  ],
+  "PR-AUC-Significance-p-value": 0.001,
+  "Precision@15-Significance-p-value": 0.0,
+  "significance_details": {
+    "pr_auc_p_value": 0.001,
+    "precision_15_p_value": 0.0,
+    "pr_auc_mean_delta": 0.09953518857139113,
+    "precision_15_mean_delta": 0.08177051282051279
+  },
+  "Multi-Horizon-Scores": {
+    "1": {
+      "horizon_weeks": 1,
+      "horizon_days": 7,
+      "PR-AUC": 0.23570456725883976,
+      "AUROC": 0.9517274777160671,
+      "Precision@15": 0.09743589743589745
+    },
+    "2": {
+      "horizon_weeks": 2,
+      "horizon_days": 14,
+      "PR-AUC": 0.20662216104953812,
+      "AUROC": 0.9493881901560435,
+      "Precision@15": 0.09333333333333334
+    },
+    "4": {
+      "horizon_weeks": 4,
+      "horizon_days": 30,
+      "PR-AUC": 0.24164239729015244,
+      "AUROC": 0.9421808574547332,
+      "Precision@15": 0.09565217391304351
+    }
+  },
+  "calibration_curve": {
+    "raw_mean_predicted": [
+      0.006329947288177169,
+      0.1448679123999247,
+      0.24665991552830943,
+      0.34835848510754713,
+      0.44756116109243144,
+      0.5498646744344601,
+      0.6492869325087104,
+      0.749671225757685,
+      0.8521241568498783,
+      0.9518930354273655
+    ],
+    "raw_fraction_positives": [
+      0.0003774859436155206,
+      0.002108814846056516,
+      0.0069269521410579345,
+      0.0024630541871921183,
+      0.008662175168431183,
+      0.010582010582010581,
+      0.018779342723004695,
+      0.024830699774266364,
+      0.041666666666666664,
+      0.17165492957746478
+    ],
+    "calibrated_mean_predicted": [
+      0.0024015879793749025,
+      0.1382880852586385,
+      0.2344424365128582,
+      0.33379277190479456,
+      0.46042929013259043,
+      0.5542249377964626,
+      0.6846617378273702,
+      0.8527256347510042,
+      0.9992019363476476
+    ],
+    "calibrated_fraction_positives": [
+      0.0024562276989461454,
+      0.08600337268128162,
+      0.17928286852589642,
+      0.4,
+      0.39285714285714285,
+      0.5,
+      0.625,
+      0.5,
+      0.7254901960784313
+    ],
+    "raw_brier": 0.051337851108123896,
+    "calibrated_brier": 0.004414057106925728
+  },
+  "psi_drift": {
+    "per_feature_psi": {
+      "weeks_since_last_event": 2.162380740302321,
+      "proximity_national_day": 0.005235415440231005,
+      "roll_events_52w": 0.0530012258712742,
+      "spatial_lag_events_4w": 0.015719456744998993,
+      "pagerank_centrality": 1.3532245120792254e-08
+    },
+    "mean_psi": 0.44726737037821407,
+    "health_label": "Drift Alert (> 0.25)",
+    "health_tier": "Drift Alert"
+  },
+  "PSI-Drift-Health": "Drift Alert (> 0.25)",
+  "morans_i": {
+    "morans_i": 0.3892550659159021,
+    "p_value": 0.001,
+    "z_sim": 18.08194050501795
+  },
+  "districts_count": 589,
+  "total_events_india_2015_plus": 3568,
+  "joined_events_count": 3533,
+  "panel_rows_full": 337497,
+  "panel_rows_latest_52w": 31217,
+  "latest_week": "2025-12-22",
+  "pytest_pass_status": true
+}

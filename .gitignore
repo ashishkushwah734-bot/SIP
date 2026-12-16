@@ -1,0 +1,21 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Raw downloaded datasets (cached locally, reproducible via src.pipeline)
+data/
+*.zip
+*.csv
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+*.log
